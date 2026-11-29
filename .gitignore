@@ -2,7 +2,8 @@
 
 !.github/
 !.config/
-
+!.dotfiles/*.sh
+!.dotfiles/*.ps1
 !.profile
 !.bash_profile
 !.bashrc
