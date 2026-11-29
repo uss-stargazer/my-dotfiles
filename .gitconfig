@@ -1,0 +1,29 @@
+[init]
+  defaultBranch = main
+
+[core]
+  editor = vim
+  autocrlf = input
+
+[color]
+  ui = auto
+
+[alias]
+  cd = checkout
+  lg = lg-less
+  lg-less = lg-branch-less --all
+  lg-more = lg-branch-more --all
+  lg-branch-less = log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(auto)%d%C(reset)'
+  lg-branch-more = log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold cyan)%aD%C(reset) %C(bold green)(%ar)%C(reset)%C(auto)%d%C(reset)%n''          %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%n'
+
+  s = status
+  ac = !git add --all && git commit -m
+  amd = !git add --all && git commit --amend
+  wip = !git add --all && git commit --no-verify --no-gpg-sign --message=wip
+  unwip = !git log -n 1 | grep -q -c wip && git reset HEAD~1
+  cont = rebase --continue # TODO: recognize and cont cherry-pick
+  abort = rebase --abort # TODO: recognize and abort cherry-pick
+  fpush = push --force-with-lease
+
+[include]
+    path = ~/.gitconfig-user

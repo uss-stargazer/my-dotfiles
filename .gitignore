@@ -1,6 +1,10 @@
 /*
 
 !.github/
+!.config/
 
 !.profile
 !.bash_profile
+!.bashrc
+!.vimrc
+!.gitconfig
