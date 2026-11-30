@@ -1,9 +1,12 @@
 /*
 
-!.github/
-!.config/
+!.dotfiles/
+.dotfiles/*
 !.dotfiles/*.sh
 !.dotfiles/*.ps1
+
+!.github/
+!.config/
 !.profile
 !.bash_profile
 !.bashrc
